@@ -135,6 +135,7 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
   white-space: nowrap;
 }
 .pill-btn:hover { border-color: var(--gold); }
+.hub-link { text-decoration: none; display: inline-flex; align-items: center; color: inherit; }
 
 /* Container & Cards */
 .container { max-width: 1060px; margin: 0 auto; padding: 0.9rem 0.95rem 3.2rem; display: grid; gap: 0.9rem; }

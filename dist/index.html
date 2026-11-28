@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1b18">
+  <meta name="description" content="星渊牌局（Astral Deck）：Balatro 风格单机卡牌构筑肉鸽。用筹码 × 倍率、30 张星灵小丑牌、星象升级与秘术牌库改造，轰出十万分连锁暴击！">
+  <title>星渊牌局 · Astral Deck</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2420'/%3E%3Crect x='14' y='10' width='36' height='44' rx='6' fill='%23fff8ec' stroke='%23f5b841' stroke-width='3'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-size='26' font-weight='900' fill='%23e84855'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      const key = 'play-hub-theme';
+      try {
+        const saved = localStorage.getItem(key);
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brand-home" title="返回首页">
+        <svg class="brand-crest" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="6" y="4" width="24" height="28" rx="5" fill="#fff8ec" stroke="var(--gold)" stroke-width="2.2"/>
+          <path d="M18 11L23 19H13L18 11Z" fill="var(--mult)"/>
+          <circle cx="18" cy="22" r="3" fill="var(--chips)"/>
+        </svg>
+        <span class="brand-text">
+          <strong>星渊牌局</strong>
+          <small>ASTRAL DECK</small>
+        </span>
+      </button>
+      <div class="topbar-actions">
+        <button type="button" class="pill-btn" id="sound-btn" aria-pressed="true">音效:开</button>
+        <button type="button" class="pill-btn" id="hands-btn">牌型表</button>
+        <button type="button" class="pill-btn" id="records-btn">战绩/图鉴</button>
+        <button type="button" class="pill-btn" id="theme-btn" aria-pressed="false">浅色</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <dialog id="modal" class="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
